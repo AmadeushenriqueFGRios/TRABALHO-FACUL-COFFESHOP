@@ -1,3 +1,4 @@
+#criando as classes 
 class Produto:
    def __init__(self, nome, preco, ingredientes):
      self.nome = nome
@@ -94,7 +95,7 @@ if fazer_pedido == 'S':
             
             if not produtos_do_pedido:
                 print("\nSeu pedido está vazio. Pedido cancelado.")
-                break # Exit modification loop if order is empty
+                break 
 
            
             modificar_pedido = input("Deseja remover (R), modificar quantidade (M), ou finalizar (F) o pedido? ").upper()
@@ -139,10 +140,8 @@ if fazer_pedido == 'S':
                                 except ValueError:
                                     print("Entrada inválida para a quantidade. Por favor, digite um número inteiro.")
                             break 
-                        else:
-                            print("Número de item inválido. Por favor, digite um número da lista.")
                     except ValueError:
-                        print("Entrada inválida. Por favor, digite o número do item.")
+                        print("Entrada inválida para o número do item. Por favor, digite um número inteiro.")
 
             elif modificar_pedido == 'F':
                 print("Finalizando pedido...")
@@ -152,7 +151,7 @@ if fazer_pedido == 'S':
         # depois do pedido o cadastro do cliente
         if produtos_do_pedido:
             print("\nPor favor, informe seus dados:")
-            nome_cliente = input("Qual o seu nome? ")
+            nome_cliente = input("Qual o seu nome? ") 
             email_cliente = input("Qual o seu email? ")
             telefone_cliente = input("Qual o seu telefone? ")
             endereco_cliente = input("Qual o seu endereço? ")
@@ -168,9 +167,4 @@ if fazer_pedido == 'S':
         else:
             print("Pedido cancelado.")
 
-
-    else:
-        print("Nenhum produto selecionado. Pedido cancelado.")
-
-else:
     print("Obrigado por visitar o Coffe Shop Tia Rosa!")
